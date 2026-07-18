@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="overlay">
+    <main>
+      <nav>
+        <div class="logo">
+          <img
+            src="./assests/981782e6311aeeae91981c932f59c28c-removebg-preview.png"
+            alt="Logo"
+          />
+          <h6>Productivity Dashboard</h6>
+        </div>
+        <div class="theme">
+          <button class="theme-btn">
+            <i class="ri-moon-line"></i>
+            <span>Dark</span>
+          </button>
+        </div>
+      </nav>
+
+      <div class="container">
+        <div class="left">
+          <div class="widget-div">
+            <div class="date-time">
+              <h3 id="date">17 July 2026</h3>
+              <h1 id="day">Monday</h1>
+              <h3 id="time">10:00 AM</h3>
+            </div>
+            <div class="weather">
+              <h3 class="location" id="location">New Delhi, India</h3>
+              <div class="temperature">
+                <span id="temperature">--°C</span>
+                <h5 id="condition">Loading...</h5>
+                <div class="details">
+                  <p>💧 Humidity: <span id="humidity">--%</span></p>
+                  <p>🌧 Precipitation: <span id="precipitation">--</span></p>
+                  <p>💨 Wind: <span id="wind">-- km/h</span></p>
+                </div>
+              </div>
+            
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <div class="card">
+            <div class="todo-card"></div>
+          </div>
+
+          <div class="card">
+            <div class="planner-card"></div>
+          </div>
+
+          <div class="card">
+            <div class="goal-card"></div>
+          </div>
+
+
+
+          <div class="card">
+            <div class="pomodoro-card"></div>
+          </div>
+
+          <div class="card">
+            <div class="motivation-card"></div>
+          </div>
+
+
+        </div>
+      </div>
+    </main>
+
+    <!---------------------------------------Todo List ------------------------------------>
+    <div class="todo">
+      <div class="top">
+        <h1>Your Personal Task List</h1>
+        <button id="todo-cross">X</button>
+      </div>
+
+      <div class="bottom">
+        <div class="input">
+          <input id="task-input" type="text" placeholder="Add a new task..." />
+          <button id="add-task">ADD TASK</button>
+        </div>
+
+        <!-- <div class="todo-list">
+          <h1>Task</h1>
+        </div> -->
+      </div>
+    </div>
+
+    <!---------------------------------------Daily Planner ---------------------------------->
+    <div class="planner">
+      <div class="planner-top">
+        <h1>Daily Planner</h1>
+        <button id="planner-cross">X</button>
+      </div>
+
+      <div class="planner-bottom">
+
+        <div class="plan">
+          <label class="plan-label" for="plan-input"><i>Plan your day-time:</i>
+            <input id="start-time" type="time" placeholder="Start-time"/>
+            <input id="end-time" type="time" placeholder="End-time"/>
+            <input id="plan-inp" type="text" placeholder="Enter your plan..." />
+          <button id="add-plan">Add Plan</button>
+          </label>
+          
+        </div>
+
+        <!-- <div class="outer-plan-list">
+          <div class="plan-list">
+            <div class="plan-details">
+              <h3>Starting time:</h3>
+              <h3>Ending time:</h3>
+              <h3>Plan your day</h3>
+            </div>
+            <div class="plan-buttons">
+              <button class="edit">Edit</button>
+              <button class="del">Delete</button>
+            </div> 
+          </div> -->
+        </div> 
+
+      </div>
+    </div>
+
+    <!--------------------------------------- Goal-Card -------------------------------->
+    <div class="goal">
+
+      <div class="goal-top">
+        <h1>Goals</h1>
+        <button id="goal-cross">X</button>
+      </div>
+
+      <div class="goal-mid">
+        <div class="goals-tracker">
+          <div class="total-goal">
+            <h1>Total Goals-</h1>
+            <h1 id="tg-count">0</h1>
+          </div>
+          <div class="completed">
+            <h1>Completed-</h1>
+            <h1 id="completed-count">0</h1>
+          </div>
+          <div class="pending">
+            <h1>Progress-</h1>
+            <h1 id="progress-count">0%</h1>
+          </div>
+        </div>
+
+        <div class="goal-div">
+          <input id="goal-inp" type="text" placeholder="Enter your goal..." />
+          <button id="add-goal">Add Goal</button>
+        </div>
+
+      </div>
+
+      <div class="goal-bottom">
+        <!-- <div class="outer-goal-list">
+          <div class="goal-list">
+            <h1>Goals</h1>
+            <div class="goal-btns">
+            <button class="edit">Edit</button>
+            <button class="del">Delete</button>
+          </div>
+          </div>
+
+        </div> -->
+      </div>
+
+      
+    </div>
+
+    
+    <!------------------------------------------- Motivation-Card -------------------------------->
+    
+    
+    <div class="motivation">
+      <div class="motivation-top">
+        <h1>Your Personal Motivation</h1>
+        <button id="motivation-cross">X</button>
+      </div>
+
+      <div class="motivation-bottom">
+        <div class="quote-div">
+          <div class="quote-text">
+            <h1 id="quote"><i>"The only way to do great work is to love what you do."</i> </h1>
+            <h4 id="author">~ By Author name</h4>
+          </div>
+          <button id="new-quote">New Quote</button>
+        </div>
+      </div>
+    </div>
+
+    <!--------------------------------------- Pomodoro-Card -------------------------------->
+    <div class="pomodoro">
+      <div class="pomodoro-top">
+        <h1>Your Personal Pomodoro</h1>
+        <button id="pomodoro-cross">X</button>
+      </div>
+
+      <div class="pomodoro-bottom">
+        <div class="timer-display">
+          <h1 id="timer">25:00</h1>
+          <div class="time-btns">
+            <button id="start-btn">Start</button>
+            <button id="pause-btn">Pause</button>
+            <button id="reset-btn">Reset</button>
+        </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
