@@ -167,7 +167,7 @@ nav {
 }
 .logo h6 {
   color: var(--text);
-  font-size: 3rem;
+  font-size: 2rem;
   font-weight: 600;
 }
 .theme {
@@ -491,7 +491,7 @@ label span{
   gap: 1rem;
 }
 .plan{
-  height: 5%;
+  height: 6%;
   width: 100%;
   display: flex;
   justify-content: center;
@@ -567,10 +567,11 @@ label span{
   /* background-color: goldenrod; */
 }
 #add-plan{
-  padding: 0.6rem 1.2rem;
+  padding: 0rem 1.5rem;
   background-color: #3f472f;
   color: white;
   border:none;
+  font-size: 0.8rem;
   border-radius: 1rem;
 }
 #add-plan:hover{
